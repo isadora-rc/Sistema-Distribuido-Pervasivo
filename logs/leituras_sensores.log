@@ -1,0 +1,13 @@
+{"timestamp": "2025-12-09T00:11:53.068715Z", "sala": "SalaA", "temperatura": 25.6, "luminosidade": 302.0, "presenca": false, "num_pessoas": 3}
+{"timestamp": "2025-12-09T00:11:58.069061Z", "sala": "SalaA", "temperatura": 23.8, "luminosidade": 270.0, "presenca": false, "num_pessoas": 0}
+{"timestamp": "2025-12-09T00:12:03.069983Z", "sala": "SalaA", "temperatura": 25.4, "luminosidade": 313.0, "presenca": true, "num_pessoas": 7}
+{"timestamp": "2025-12-09T00:12:08.070559Z", "sala": "SalaA", "temperatura": 23.4, "luminosidade": 345.0, "presenca": false, "num_pessoas": 0}
+{"timestamp": "2025-12-09T00:12:10.410834Z", "sala": "SalaA", "temperatura": 22.5, "luminosidade": 327.0, "presenca": true, "num_pessoas": 1}
+{"timestamp": "2025-12-09T00:12:13.071883Z", "sala": "SalaA", "temperatura": 25.3, "luminosidade": 297.0, "presenca": false, "num_pessoas": 0}
+{"timestamp": "2025-12-09T00:12:13.411767Z", "sala": "SalaA", "temperatura": 23.6, "luminosidade": 296.0, "presenca": true, "num_pessoas": 5}
+{"timestamp": "2025-12-09T00:12:16.413061Z", "sala": "SalaA", "temperatura": 24.7, "luminosidade": 223.0, "presenca": true, "num_pessoas": 8}
+{"timestamp": "2025-12-09T00:12:18.073028Z", "sala": "SalaA", "temperatura": 24.4, "luminosidade": 288.0, "presenca": false, "num_pessoas": 8}
+{"timestamp": "2025-12-09T00:12:19.414299Z", "sala": "SalaA", "temperatura": 24.7, "luminosidade": 305.0, "presenca": true, "num_pessoas": 5}
+{"timestamp": "2025-12-09T00:12:22.415562Z", "sala": "SalaA", "temperatura": 24.6, "luminosidade": 311.0, "presenca": true, "num_pessoas": 3}
+{"timestamp": "2025-12-09T00:12:23.074450Z", "sala": "SalaA", "temperatura": 23.9, "luminosidade": 359.0, "presenca": false, "num_pessoas": 0}
+{"timestamp": "2025-12-09T00:12:25.416892Z", "sala": "SalaA", "temperatura": 26.2, "luminosidade": 271.0, "presenca": true, "num_pessoas": 1}
